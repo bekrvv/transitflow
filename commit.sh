@@ -1,7 +1,7 @@
 #!/bin/bash
 
 year=2026
-month=1
+month=2
 
 messages=(
 "update project files"
